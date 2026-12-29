@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#8B0111"><title>Jungle Grill, Playa Flamingo</title>
+<link rel="icon" href="img/jaguar-madera.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css"></head>
+<body class="en-entrada">
+
+<div id="entrada" aria-hidden="true">
+  <div class="borde"></div>
+  <div class="rojo"><i class="rombos i"></i><i class="rombos d"></i><img class="r1" src="img/hojas-izq.webp" alt=""><img class="r2" src="img/hojas-der.webp" alt=""></div>
+  <canvas class="papelitos"></canvas>
+  <div class="marca" id="marca">
+    <img class="palma" src="img/palma-hueso.png" alt="">
+    <canvas class="jag" width="740" height="290"></canvas>
+    <img class="real" src="img/logo-hueso.png" alt="">
+  </div>
+</div>
+<button id="saltar" type="button" data-es="Saltar">Skip</button>
+
+<header id="barra"><a class="b-nombre" href="#noche" aria-label="Jungle Grill"><img src="img/nombre-hueso.png" alt="Jungle Grill"></a>
+  <nav><a class="solo-g" href="#fuego-ancla" data-es="La parrilla">The grill</a><a class="solo-g" href="#maridaje" data-es="Maridaje">Pairing</a><a href="#menu" data-es="Menú">Menu</a><button id="idioma" type="button" aria-label="Cambiar a español">ES</button><a class="boton lleno chico" href="#mesa" data-es="Reservar">Reserve</a></nav></header>
+
+<main>
+<section id="noche" class="acto" data-acto="noche" style="--h:620"><div class="esc">
+  <div class="mundo">
+    <img class="cielo" src="img/cielo.webp" alt=""><img class="templo" src="img/piramide.webp" alt=""><div class="oscuro"></div><i class="templo t-luz"></i>
+    <div class="franja"><img src="img/selva-izq.webp" alt=""><img src="img/selva-der.webp" alt=""><img src="img/selva-izq.webp" alt=""><img src="img/selva-der.webp" alt=""></div>
+    <div class="piso"><svg viewBox="0 0 3000 100" preserveAspectRatio="none"><path d="M0 38C200 10 420 52 700 34S1200 8 1500 30s560 24 820 4 480 12 680 2V100H0z" fill="#3a1608"/><path d="M0 48C240 22 420 62 720 44S1230 20 1520 42s540 22 800 4 480 14 680 4V100H0z" fill="#160804"/></svg></div>
+    <i class="sombra"></i><canvas class="jag" id="jag" width="740" height="290" role="img" aria-label="Paper jaguar"></canvas>
+    <img class="hoja h1" src="img/hojas-izq.webp" alt=""><img class="hoja h2" src="img/hojas-der.webp" alt="">
+  </div>
+  <canvas class="brasas" data-n="34"></canvas>
+  <div class="heroe"><h1 id="nombre" aria-label="Jungle Grill"><span class="n1"></span><span class="n2"></span></h1>
+    <p class="lema" data-es="Alta cocina en la selva">Elevated dining in the jungle</p>
+    <p class="botones"><a class="boton lleno" href="#mesa" data-es="Reservar una mesa">Reserve a table</a><a class="boton linea" href="#menu" data-es="Ver el menú">See the menu</a></p>
+    <p class="abierto" id="abierto"></p></div>
+  <p class="baje" id="baje" data-es="Baje y él camina con usted">Scroll and he walks with you</p>
+  <p class="rotulo" id="t1" data-es="El sol baja.<br>La parrilla se enciende.">The sun goes down.<br>The grill lights up.</p>
+  <p class="rotulo" id="t2" data-es="Lo estaba esperando.">He was expecting you.</p>
+  <div class="ojo"><img src="img/ojo.webp" alt=""></div>
+  <p class="rotulo bajo" id="t3" data-es="Descubra el Espíritu del Jaguar">Discover the Spirit of the Jaguar</p>
+  <div class="fuego" id="fuego"><img class="parrilla" src="img/parrilla.webp" alt=""><i class="calor"></i>
+    <p class="gigante" id="g-fuego"><span>Kansas</span> <span>City</span></p>
+    <div class="corte"><i class="s-corte"></i><img src="img/crudo.webp" alt=""><img class="sellado" src="img/sellado.webp" alt="Kansas City Strip"></div>
+    <canvas class="brasas" id="chispas" data-n="60"></canvas>
+    <div class="ficha" id="f-fuego"><div><h2>Kansas City Strip</h2><p data-es="16 onzas de Wagyu cruzado, 100 % orgánico y sin hormonas.">16 oz of Wagyu cross, 100% organic and hormone free.</p></div><p class="precio"><i>₡</i>37,000</p></div>
+  </div>
+</div><i id="fuego-ancla"></i></section>
+
+<section id="finca" data-acto="finca"><img src="img/finca.webp" alt="Paper landscape of a ranch in the mountains"><div class="f-txt"><h2 data-es="De nuestra tierra a su mesa">From our land to your table</h2><p data-es="Nuestros cortes vienen de dos fincas de montaña en el Valle Central de Costa Rica.">Our steaks come from two mountain ranches in Costa Rica’s Central Valley.</p></div><span class="tag a">La Josefina</span><span class="tag b">Las Nubes</span></section>
+
+<section id="platos" class="acto" data-acto="platos" style="--h:640"><div class="esc">
+  <article class="plato p-rojo" data-tono="osc"><i class="medallon"></i><p class="gigante uno" data-es="Torta">Torte</p><p class="gigante dos">Wagyu</p>
+    <img class="flota" style="--x:8;--y:52;--w:13" src="img/i-ajo.webp" alt=""><img class="flota" style="--x:90;--y:9;--w:14" src="img/i-sal.webp" alt=""><img class="flota" style="--x:89;--y:64;--w:13" src="img/i-perejil.webp" alt="">
+    <div class="caja"><i class="s-plato"></i><img src="img/w-plato.webp" alt=""><img class="torta" src="img/w-torta.webp" alt=""><img class="filete" src="img/w-filete.webp" alt=""><img class="aro" src="img/w-aro.webp" alt=""></div>
+    <div class="ficha"><div><h2>Wagyu Cross Tenderloin</h2><p data-es="Con nuestra torta de papa y aro de cebolla.">With our signature potato torte and onion ring.</p></div><p class="precio"><i>₡</i>33,000</p></div></article>
+  <article class="plato p-crema" data-tono="claro"><i class="medallon"></i><p class="gigante" data-es="Langosta">Lobster</p>
+    <img class="flota" style="--x:8;--y:58;--w:15" src="img/i-limon.webp" alt=""><img class="flota" style="--x:91;--y:9;--w:13" src="img/i-perejil.webp" alt=""><img class="flota" style="--x:90;--y:66;--w:12" src="img/i-sal.webp" alt="">
+    <div class="caja"><i class="s-plato"></i><img src="img/langosta.webp" alt="Grilled Pacific lobster"></div>
+    <div class="ficha"><div><h2>Fresh Lobster</h2><p data-es="1 kg de langosta del Pacífico a la parrilla, con la salsa que prefiera.">1 kg of grilled Pacific lobster with your choice of sauce.</p></div><p class="precio"><i>₡</i>39,400</p></div></article>
+  <article class="plato p-selva" data-tono="osc"><i class="medallon"></i><p class="gigante" data-es="Pulpo">Octopus</p>
+    <img class="flota" style="--x:8;--y:54;--w:15" src="img/i-perejil.webp" alt=""><img class="flota" style="--x:91;--y:9;--w:12" src="img/i-ajo.webp" alt=""><img class="flota" style="--x:89;--y:66;--w:15" src="img/i-aro.webp" alt="">
+    <div class="caja"><i class="s-plato"></i><img src="img/pulpo.webp" alt="Grilled octopus"></div>
+    <div class="ficha"><div><h2>Marinated & Grilled Octopus</h2><p data-es="Con chimichurri.">Served with chimichurri.</p></div><p class="precio"><i>₡</i>26,000</p></div></article>
+  <article class="plato p-brasa" data-tono="claro"><i class="medallon"></i><p class="gigante doble" data-es="<span>Mar y</span> <span>Tierra</span>"><span>Surf &</span> <span>Turf</span></p>
+    <img class="flota" style="--x:8;--y:50;--w:16" src="img/i-camaron.webp" alt=""><img class="flota" style="--x:91;--y:8;--w:14" src="img/i-limon.webp" alt=""><img class="flota" style="--x:90;--y:66;--w:12" src="img/i-sal.webp" alt="">
+    <div class="caja"><i class="s-plato"></i><img src="img/surf.webp" alt="Filet mignon and grilled shrimp"></div>
+    <div class="ficha"><div><h2>Surf & Turf</h2><p data-es="Filet mignon de 8 onzas y camarones jumbo, con mantequilla y limón.">8 oz filet mignon and grilled jumbo shrimp, with drawn butter and lemon.</p></div><p class="precio"><i>₡</i>41,800</p></div></article>
+</div></section>
+
+<section id="maridaje" class="acto" data-acto="maridaje" style="--h:430"><div class="esc">
+  <div class="mesa"><img class="m-fondo" src="img/mesa.webp" alt=""><i class="velo"></i>
+    <span class="figura" style="--a:35"><img src="img/f-ave.webp" alt=""></span><span class="figura" style="--a:46"><img src="img/f-vaso.webp" alt=""></span><span class="figura" style="--a:31"><img src="img/f-tazon.webp" alt=""></span>
+    <img class="copa" src="img/blanco.webp" alt="White wine"><img class="copa" src="img/tinto.webp" alt="Red wine"><img class="copa mar" src="img/martini.webp" alt="Espresso martini"></div>
+  <h2 class="m-tit" data-es="El arte del maridaje">The Art of Pairing</h2>
+  <div class="m-info"><h3 data-es="Primero, un blanco">First, a white</h3><p data-es="Elegante y fresco, para las entradas.">Elegant and fresh, for the starters.</p><p class="copas"><b>Sella & Mosca Vermentino</b> ₡5,500<br><b>Enate 234 Chardonnay</b> ₡5,500<br><b>Protos Verdejo</b> ₡5,000</p></div>
+  <div class="m-info"><h3 data-es="Con el corte, un tinto">With the steak, a red</h3><p data-es="Intenso y expresivo, para la parrilla.">Rich and expressive, for the grill.</p><p class="copas"><b>Melini Chianti DOCG</b> ₡6,000<br><b>Doppio Passo Primitivo</b> ₡5,500<br><b>Enate “Tapas” Tempranillo</b> ₡5,000</p></div>
+  <div class="m-info"><h3 data-es="Y para cerrar, un martini">And to finish, a martini</h3><p data-es="El último sorbo de la noche.">The last sip of the night.</p><p class="copas"><b>Espresso Martini</b> ₡7,000<br><b>Pistachio Mocha Espresso Martini</b> ₡7,500</p></div>
+</div></section>
+
+<section id="espiritu" class="acto" data-acto="espiritu" style="--h:520"><div class="esc">
+  <img class="pared" src="img/barro.webp" alt="">
+  <div class="guardias"><span class="g-ave"><img src="img/f-ave.webp" alt="Clay vessel shaped like a bird"></span><span class="g-vaso"><img src="img/f-vaso.webp" alt="Clay vessel shaped like a jaguar"></span><span class="g-tazon"><img src="img/f-tazon.webp" alt="Clay bowl shaped like a jaguar"></span></div>
+  <div class="losa" id="losa" role="img" aria-label="Carved clay slab of a jaguar"><i class="hueco"></i></div>
+  <i class="antorcha"></i><i class="ojo-losa"></i>
+  <div class="banda arriba"></div><div class="banda abajo"></div>
+  <p class="e-txt" data-es="En Guaitil, los artesanos mantienen vivo el barro chorotega.">In Guaitil, artisans keep Chorotega pottery alive.</p>
+  <p class="e-txt" data-es="Para ellos, el jaguar es fuerza, valentía y protección.">To them, the jaguar is strength, courage and protection.</p>
+  <p class="e-txt" data-es="Esta noche cuida su mesa.">Tonight, it watches over your table.</p>
+  <div class="portada" id="portada"><i class="rombos i"></i><i class="rombos d"></i><i class="marco"></i><img src="img/logo-rojo.webp" alt="Jungle Grill"></div>
+</div></section>
+
+<section id="menu" data-tono="claro"><i class="rombos i"></i><i class="rombos d"></i><div class="banda-m"></div><div class="in"><h2 data-es="El menú">The menu</h2><div class="tabs" role="tablist" id="tabs"></div><div class="figura-menu" id="figura" aria-hidden="true"></div><div class="hoja-menu" id="hoja" role="tabpanel" tabindex="0"></div><p class="pie-menu" data-es="Precios en colones, con impuestos incluidos.">Prices in colones, taxes included.</p></div></section>
+
+<section id="mesa" data-acto="mesa"><i class="friso"></i><img class="r-fondo" src="img/mesa.webp" alt=""><i class="r-luz"></i><div class="in">
+  <h2 data-es="Su mesa lo espera">Your table is waiting</h2>
+  <form id="reserva">
+    <fieldset><legend data-es="¿Qué noche?">Which night?</legend><div class="fichas" id="dias"></div></fieldset>
+    <fieldset><legend data-es="¿A qué hora?">What time?</legend><div class="fichas" id="horas"></div></fieldset>
+    <fieldset class="velas-c"><legend data-es="¿Cuántos son? Encienda una vela por persona.">How many of you? Light a candle for each guest.</legend><div class="velas" id="velas"></div></fieldset>
+    <button class="boton lleno grande" id="reservar"></button>
+  </form>
+  <div class="listo" id="listo" hidden tabindex="-1"><canvas class="jag" width="740" height="290"></canvas><h3></h3><p class="l-det"></p><p class="l-nota" data-es="Esto es una demostración: no se envió ninguna reserva.">This is a demo: no reservation was sent.</p><button type="button" class="boton linea" id="otra" data-es="Cambiar la reserva">Change it</button></div>
+</div></section>
+
+<footer id="brasa" data-acto="brasa"><div class="in"><p class="frase" data-es="Que el Espíritu del Jaguar cuide su noche.">May the Spirit of the Jaguar watch over your evening.</p>
+  <canvas id="letras" role="img" aria-label="Jungle Grill"></canvas>
+  <div class="datos"><div><h3 data-es="Dónde">Where</h3><p>Flamingo Plaza, Playa Flamingo<br>Guanacaste, Costa Rica</p><a href="https://www.google.com/maps/search/?api=1&query=Jungle+Grill+Playa+Flamingo+Guanacaste" target="_blank" rel="noopener" data-es="Cómo llegar">Get directions</a></div><div><h3 data-es="Cuándo">When</h3><p data-es="Todos los días<br>de 5 a 10 p. m.">Every day<br>5 to 10 pm</p></div><div><h3 data-es="Reservas">Reservations</h3><p><a href="tel:+50683985295">+506 8398 5295</a><br><a href="tel:+50683674267">+506 8367 4267</a></p><a href="https://www.instagram.com/junglegrillcr/" target="_blank" rel="noopener">Instagram</a></div></div>
+  <p class="credito"><span data-es="Propuesta de diseño de AW-RiseCR. La comida es de muestra.">Design concept by AW-RiseCR. Food images are samples.</span> <button type="button" id="repetir" data-es="Ver la entrada otra vez">Watch the intro again</button></p></div></footer>
+</main>
+<script src="menu.js"></script><script src="web.js"></script></body></html>

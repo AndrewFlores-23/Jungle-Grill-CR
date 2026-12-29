@@ -159,13 +159,13 @@ canvas.brasas{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 @media(min-width:761px) and (max-aspect-ratio:1/1){#nombre{--n:118vw}#jag{width:66vw;margin-left:-33vw}.m-info{top:190px}.m-tit{top:110px}.hoja{height:50%}.gigante span{display:inline}}
 
-/* celular, versión reducida: cada elemento cabe completo y proporcionado a la pantalla */
+/* celular: cada elemento cabe completo y proporcionado a la pantalla */
 @media(max-width:760px),(max-aspect-ratio:1/1){
-.justo #nombre{--n:122vw}.justo .hoja{height:43%}.justo .h1{left:-70px}.justo .h2{right:-78px}
-.justo #jag{width:64vw;margin-left:-32vw}.justo .sombra{width:47vw}.justo .templo{--w:min(96vw,56vh)}
-.justo .corte{width:min(86vw,62vh);margin-left:calc(min(86vw,62vh)/-2);margin-top:calc(min(86vw,62vh)*-.2812)}.justo #g-fuego{top:19%}
-.justo .plato .gigante{top:19%}.justo .plato .caja{--t:min(86vw,54vh);top:51%}.justo .medallon{--m:min(100vw,66vh);top:52%}.justo .flota{width:54px;margin-left:-27px}
-.justo .copa{height:min(35%,calc(83% - 304px))}.justo .figura{height:min(calc(var(--a)*.52%),calc(73% - 304px))}
-.justo .guardias{width:min(78vw,60vh);height:38vh}.justo .losa,.justo .ojo-losa{--l:min(72vw,50vh)}.justo .portada img{width:60vw}
-.justo .figura-menu{height:clamp(140px,19vh,180px)}.justo .rombos{width:64px;background-size:64px 64px}.justo .marca{width:76vw}
+#nombre{--n:122vw}.hoja{height:43%}.h1{left:-70px}.h2{right:-78px}
+#jag{width:64vw;margin-left:-32vw}.sombra{width:47vw}.templo{--w:min(96vw,56vh)}
+.corte{width:min(86vw,62vh);margin-left:calc(min(86vw,62vh)/-2);margin-top:calc(min(86vw,62vh)*-.2812)}#g-fuego{top:19%}
+.plato .gigante{top:19%}.plato .caja{--t:min(86vw,54vh);top:51%}.medallon{--m:min(100vw,66vh);top:52%}.flota{width:54px;margin-left:-27px}
+.copa{height:min(35%,calc(83% - 304px))}.figura{height:min(calc(var(--a)*.52%),calc(73% - 304px))}
+.guardias{width:min(78vw,60vh);height:38vh}.losa,.ojo-losa{--l:min(72vw,50vh)}.portada img{width:60vw}
+.figura-menu{height:clamp(140px,19vh,180px)}.rombos{width:64px;background-size:64px 64px}.marca{width:76vw}
 }

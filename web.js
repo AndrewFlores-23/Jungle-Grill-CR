@@ -4,9 +4,11 @@ const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sg=(p,a,b)=>cl((p-a)/(b-a)),mz=(
 const eo=t=>1-(1-t)**3,ei=t=>t*t*t,io=t=>t<.5?4*t**3:1-(-2*t+2)**3/2;
 const pasa=(p,a,b,c,d)=>Math.min(sg(p,a,b),1-sg(p,c,d));          // entra, se queda y sale
 const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,Q=new URLSearchParams(location.search);
-const T=(e,x)=>{e.style.transform=x},O=(e,v)=>{e.style.opacity=v;e.style.visibility=v>.003?'visible':'hidden'};
+const T=(e,x)=>{e.style.transform=x},O=(e,v)=>{e.style.opacity=v;e.style.visibility=v>.003?'inherit':'hidden'};
 let W=innerWidth,H=innerHeight,ES=false;const esCel=()=>W<=760||W<=H;
 history.scrollRestoration='manual';
+// versión de celular con los elementos completos en pantalla
+const JUSTO=Q.get('justo')!==null;document.documentElement.classList.toggle('justo',JUSTO);
 
 /* ---------- jaguar de papel: 0-7 camina, 8-11 mira, 12-17 corre, 18 frena ---------- */
 const hoja=new Image();hoja.src='img/jaguar-hoja.webp';
@@ -120,9 +122,13 @@ const $m={mesa:$('.mesa'),copas:$$('.copa'),info:$$('.m-info'),fig:$$('.figura')
 
 /* ---------- medidas ---------- */
 const S=$$('[data-acto]').map(el=>({el,fn:actos[el.dataset.acto]}));
-function encaja(){$$('.gigante').forEach(g=>{const f=$$('span',g),lin=W<=760?f.length||1:1;g.style.fontSize='100px';const r=document.createRange();let w=0;(lin>1?f:[g]).forEach(e=>{r.selectNodeContents(e);w=Math.max(w,r.getBoundingClientRect().width/(e.closest('.gigante').getBoundingClientRect().width/g.offsetWidth||1))});g.style.fontSize=Math.min(W*.93/w*100,geo.A*(lin>1?.27:.46))+'px'})}
+// ancho completo; si dos renglones chocan con el plato, la palabra pasa a uno solo
+function encaja(){const A=geo.A,r=document.createRange(),ancho=(g,l)=>{let w=0;l.forEach(e=>{r.selectNodeContents(e);w=Math.max(w,r.getBoundingClientRect().width/(g.getBoundingClientRect().width/g.offsetWidth||1))});return W*(JUSTO&&esCel()?.8:.93)/w*100};
+ $$('.gigante').forEach(g=>{const f=$$('span',g),c=$('.caja',g.parentElement),dos=W<=760&&f.length>1;g.classList.remove('linea');g.style.fontSize='100px';let z=Math.min(ancho(g,dos?f:[g]),A*(dos?.27:.46));
+  if(dos){z=Math.min(z,c?(c.offsetTop+c.offsetHeight*.2-g.offsetTop)*.66:A*.15);g.classList.add('linea');const u=ancho(g,[g]);if(z<u*1.25)z=u;else g.classList.remove('linea')}
+  g.style.fontSize=z+'px'})}
 function mide(){W=innerWidth;H=innerHeight;const A=$('#noche .esc').offsetHeight,cel=esCel(),j=N.jag;geo.A=A;geo.jw=j.offsetWidth;geo.ex=j.offsetLeft+j.offsetWidth*562/740;geo.ey=j.offsetTop+j.offsetHeight*82/290;geo.golpe??=-9;geo.vf=.62;geo.ojoW=Math.max(W,A*1.7778);
- const h=A*(cel?.36:.5),w=h*900/461;let xs=[-w*.04,W*(cel?.66:.66)];xs.push(xs[1]+w*.8,xs[1]+w*1.62);N.sel.forEach((e,i)=>{e.style.height=h+'px';e.style.left=xs[i]+'px';e.style.bottom=A*(cel?.075:.045)+'px'});
+ const h=A*(cel?JUSTO?.29:.36:.5),w=h*900/461;let xs=[-w*.04,W*(cel?.66:.66)];xs.push(xs[1]+w*.8,xs[1]+w*1.62);N.sel.forEach((e,i)=>{e.style.height=h+'px';e.style.left=xs[i]+'px';e.style.bottom=A*(cel?.075:.045)+'px'});
  CP=cel?[0,.5,1]:[.03,.5,.97];geo.mw=cel?A*2.1:Math.max(A*3.2,W*2.55);$m.mesa.style.width=geo.mw+'px';const rec=geo.mw-W;$m.copas.forEach((c,i)=>{c.style.left=(W/2+CP[i]*rec)+'px'});$m.fig.forEach((c,i)=>{c.style.left=(W/2+(cel?CP[i]-.25:CP[i])*rec-(cel?0:Math.min(W*.24,A*.42)))+'px'});
  S.forEach(s=>{const r=s.el.getBoundingClientRect();s.y=r.top+scrollY;s.h=r.height});T($e.ant,'none');B1.mide();B2.mide();letras.mide();encaja()}
 

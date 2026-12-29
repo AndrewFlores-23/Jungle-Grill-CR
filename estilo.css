@@ -142,7 +142,7 @@ canvas.brasas{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 
 @media(max-width:760px),(max-aspect-ratio:1/1){
 .solo-g{display:none}#barra{padding:12px 16px}#barra .b-nombre{width:112px}
-.gigante span{display:block}.cielo{bottom:0;width:calc(var(--alto)*1.2);margin-left:calc(var(--alto)*-.6);-webkit-mask-image:linear-gradient(#0000,#000 22%);mask-image:linear-gradient(#0000,#000 22%)}
+.gigante span{display:block}.gigante.linea span{display:inline}.cielo{bottom:0;width:calc(var(--alto)*1.2);margin-left:calc(var(--alto)*-.6);-webkit-mask-image:linear-gradient(#0000,#000 22%);mask-image:linear-gradient(#0000,#000 22%)}
 .hoja{height:58%}.h1{left:-92px;top:-3%}.h2{right:-104px;top:auto;bottom:-6%}
 #entrada .rojo img{height:56%}#entrada .r1{left:-22%;bottom:-6%}#entrada .r2{right:-26%;top:-6%}
 .heroe{top:clamp(84px,12vh,120px)}#nombre{flex-direction:column;align-items:center;gap:calc(var(--n)*.022);--n:150vw}
@@ -151,10 +151,21 @@ canvas.brasas{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 .corte{top:54%}#g-fuego{top:15%}.ficha{gap:14px}.ficha div>p{font-size:16px;line-height:1.45}
 .plato .gigante{top:16%}.plato .caja{--t:min(112vw,66vh);top:51%}.flota{margin-left:-40px;width:74px}
 #finca{height:104vh}.tag.a{left:7%;top:58%}.tag.b{right:7%;top:70%}.f-txt{padding-top:13vh}
-.copa{height:46%;bottom:17%}.m-tit{top:88px}.m-info{left:22px;right:22px;top:152px;width:auto;text-align:center}.m-info .copas{margin-top:8px;font-size:15px;line-height:1.55}
-.templo{--w:158vw;bottom:calc(9% + var(--bajo)*.6)}#menu .rombos{display:none}.rombos{width:84px;background-size:84px 84px}.g-ave{left:0;width:31%;bottom:-5%}.g-vaso{left:25%;width:46%;bottom:6%}.g-tazon{left:55%;width:45%;bottom:-7%}.guardias{bottom:36%}.e-txt{bottom:calc(14vh + var(--bajo));max-width:21ch}.portada img{width:76vw}.figura{bottom:27%;height:calc(var(--a)*.7%)}
+.copa{height:min(46%,calc(83% - 304px));bottom:17%}.m-tit{top:88px}.m-info{left:22px;right:22px;top:152px;width:auto;text-align:center}.m-info .copas{margin-top:8px;font-size:15px;line-height:1.55}
+.templo{--w:min(158vw,80vh);bottom:calc(9% + var(--bajo)*.6)}#menu .rombos{display:none}.rombos{width:84px;background-size:84px 84px}.g-ave{left:0;width:31%;bottom:-5%}.g-vaso{left:25%;width:46%;bottom:6%}.g-tazon{left:55%;width:45%;bottom:-7%}.guardias{bottom:36%}.e-txt{bottom:calc(14vh + var(--bajo));max-width:21ch}.portada img{width:76vw}.figura{bottom:27%;height:min(calc(var(--a)*.7%),calc(73% - 304px))}
 .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:0 -20px 34px;padding:0 20px;scrollbar-width:none;gap:24px}.cols{columns:1}
 .fichas{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -20px;padding:0 20px;scrollbar-width:none}.fichas button{flex:none}#horas{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;overflow:visible}#horas button{padding:0}
 .datos{grid-template-columns:1fr;gap:34px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 @media(min-width:761px) and (max-aspect-ratio:1/1){#nombre{--n:118vw}#jag{width:66vw;margin-left:-33vw}.m-info{top:190px}.m-tit{top:110px}.hoja{height:50%}.gigante span{display:inline}}
+
+/* celular, versión reducida: cada elemento cabe completo y proporcionado a la pantalla */
+@media(max-width:760px),(max-aspect-ratio:1/1){
+.justo #nombre{--n:122vw}.justo .hoja{height:43%}.justo .h1{left:-70px}.justo .h2{right:-78px}
+.justo #jag{width:64vw;margin-left:-32vw}.justo .sombra{width:47vw}.justo .templo{--w:min(96vw,56vh)}
+.justo .corte{width:min(86vw,62vh);margin-left:calc(min(86vw,62vh)/-2);margin-top:calc(min(86vw,62vh)*-.2812)}.justo #g-fuego{top:19%}
+.justo .plato .gigante{top:19%}.justo .plato .caja{--t:min(86vw,54vh);top:51%}.justo .medallon{--m:min(100vw,66vh);top:52%}.justo .flota{width:54px;margin-left:-27px}
+.justo .copa{height:min(35%,calc(83% - 304px))}.justo .figura{height:min(calc(var(--a)*.52%),calc(73% - 304px))}
+.justo .guardias{width:min(78vw,60vh);height:38vh}.justo .losa,.justo .ojo-losa{--l:min(72vw,50vh)}.justo .portada img{width:60vw}
+.justo .figura-menu{height:clamp(140px,19vh,180px)}.justo .rombos{width:64px;background-size:64px 64px}.justo .marca{width:76vw}
+}
